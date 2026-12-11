@@ -1,0 +1,6 @@
+{
+  "name": "Study Well Institute",
+  "description": "Top-rated coaching institute in Damodar Nagar & Barra, Kanpur for Class 6–12 CBSE/ICSE Boards, CUET, JEE, and NEET preparation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
